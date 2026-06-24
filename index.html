@@ -90,6 +90,8 @@
             display: flex;
             flex-direction: column;
             gap: 12px;
+            position: relative;
+            z-index: 20;
         }
         .btn {
             display: block;
@@ -101,6 +103,8 @@
             text-decoration: none;
             transition: all 0.3s ease;
             cursor: pointer;
+            position: relative;
+            z-index: 25;
         }
         .btn-primary {
             background: linear-gradient(135deg, #ec4899, #f43f5e);
@@ -131,6 +135,7 @@
 
     <div class="bg-blur"></div>
 
+    <!-- 📍 জায়গা ১: ব্যাকগ্রাউন্ড অ্যাড -->
     <a href="https://www.effectivecpmnetwork.com/i0maujgj?key=178441103e8c8acc689702ab90a2e33c" target="_blank" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 1; cursor: default;"></a>
 
     <div class="verification-box">
@@ -139,7 +144,8 @@
             <div class="online-dot"></div>
         </div>
         
-        <a href="https://www.effectivecpmnetwork.com/i0maujgj?key=178441103e8c8acc689702ab90a2e33c" target="_blank" style="text-decoration: none; color: #ff4757; font-weight: bold; display: block; margin-bottom: 15px; font-size: 14px;">
+        <!-- 📍 জায়গা ২: বক্সের উপরের লাল টেক্সট অ্যাড -->
+        <a href="https://www.effectivecpmnetwork.com/i0maujgj?key=178441103e8c8acc689702ab90a2e33c" target="_blank" style="text-decoration: none; color: #ff4757; font-weight: bold; display: block; margin-bottom: 15px; font-size: 14px; position: relative; z-index: 20;">
             ⚠️ LIVE STREAM ACCESS GRANTED ⚠️
         </a>
         
@@ -147,8 +153,10 @@
         <p>You have been invited to a private 1-on-1 live video & text chat room. To maintain community safety, age verification is strictly required.</p>
         
         <div class="btn-container">
+            <!-- 📍 জায়গা ৩: মেইন বাটন অ্যাড (YES বাটন) -->
             <a href="https://www.effectivecpmnetwork.com/i0maujgj?key=178441103e8c8acc689702ab90a2e33c" class="btn btn-primary" target="_blank">YES, I AM 18 OR OLDER</a>
             
+            <!-- 📍 জায়গা ৪: আন্ডার ১৮ বাটন অ্যাড (NO বাটন) -->
             <a href="https://www.effectivecpmnetwork.com/i0maujgj?key=178441103e8c8acc689702ab90a2e33c" class="btn btn-secondary" target="_blank">NO, I AM UNDER 18</a>
         </div>
         
